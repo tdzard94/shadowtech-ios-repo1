@@ -21,6 +21,26 @@ Author: ShadowTech
 
 Package: com.shadowtech.ios
 Architecture: iphoneos-arm64
+Version: 1.0.12
+Section: System
+Maintainer: ShadowTech
+Installed-Size: 9456
+Depends: preferenceloader, zip (>= 2.2), unzip (>= 6.0), curl, ldid (>= 2.0), sqlite3 (>= 3.24) | firmware (<< 7.0)
+Filename: ./debians/com.shadowtech.ios_1.0.12_iphoneos-arm64.deb
+Size: 2150124
+MD5sum: 216ba58d46dbdb4b39d9c5473a05e023
+SHA1: 37a74e26fbff4bc9cea527b23db98ed3ea4acd26
+SHA256: 3d45aee897f6ec03fba2e696572498be84516403cc06e6a5bbc5633ba7b08251
+SHA512: 8bb1d31ffb7a9294d98dd4d510868bdd6ff316f56fddbf60f03cd7e3414bbe31b3f93b469f5da7bc99edc07858cd50506d2f1906d0a8b2f4b0360c98937bbbd8
+Description: ShadowTech ios autolead
+Tag: role::hacker
+Name: shadowios
+Depiction: https://repo.shadowtech.vip/depictions/web/?p=com.shadowtech.ios
+SileoDepiction: https://repo.shadowtech.vip/depictions/native/com.shadowtech.ios/depiction.json
+Author: ShadowTech
+
+Package: com.shadowtech.ios
+Architecture: iphoneos-arm64
 Version: 1.0.2~b24
 Section: System
 Maintainer: ShadowTech
@@ -99,6 +119,26 @@ Tag: role::hacker
 Name: shadowios
 Depiction: https://repo.shadowtech.vip/depictions/web/?p=com.shadowtech.ios
 SileoDepiction: https://repo.shadowtech.vip/depictions/native/com.shadowtech.ios/depiction.json
+Author: ShadowTech
+
+Package: com.shadowtech.shadowiosroothide
+Architecture: iphoneos-arm64e
+Version: 1.0.12
+Section: System
+Maintainer: ShadowTech
+Installed-Size: 9424
+Depends: preferenceloader, zip (>= 2.2), unzip (>= 6.0), curl, ldid (>= 2.0), sqlite3 (>= 3.24) | firmware (<< 7.0)
+Filename: ./debians/com.shadowtech.shadowiosroothide_1.0.12_iphoneos-arm64e.deb
+Size: 2145696
+MD5sum: b0f3a308e758d1e326897c7dc3d62707
+SHA1: 3f769482337495ddf1c5f5f85fd159d41b5bd1bc
+SHA256: 35922c1abe0a8e164e60e8cc97ef323718bc11a865158ea4c5886887065247c8
+SHA512: fb83a138b88f333ceac4cc2989169a62476083c506c37b97730f1825c7cd91016d9a0d3e38b3b2bf7e40fad9cf4894e0273b93f482d72cfb599d8e8a9122aede
+Description: ShadowTech ios autolead
+Tag: role::hacker
+Name: shadowiosroothide
+Depiction: https://repo.shadowtech.vip/depictions/web/?p=com.shadowtech.shadowiosroothide
+SileoDepiction: https://repo.shadowtech.vip/depictions/native/com.shadowtech.shadowiosroothide/depiction.json
 Author: ShadowTech
 
 Package: com.shadowtech.shadowiosroothide
