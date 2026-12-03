@@ -129,11 +129,11 @@ Maintainer: ShadowTech
 Installed-Size: 9424
 Depends: preferenceloader, zip (>= 2.2), unzip (>= 6.0), curl, ldid (>= 2.0), sqlite3 (>= 3.24) | firmware (<< 7.0)
 Filename: ./debians/com.shadowtech.shadowiosroothide_1.0.12_iphoneos-arm64e.deb
-Size: 2145696
-MD5sum: b0f3a308e758d1e326897c7dc3d62707
-SHA1: 3f769482337495ddf1c5f5f85fd159d41b5bd1bc
-SHA256: 35922c1abe0a8e164e60e8cc97ef323718bc11a865158ea4c5886887065247c8
-SHA512: fb83a138b88f333ceac4cc2989169a62476083c506c37b97730f1825c7cd91016d9a0d3e38b3b2bf7e40fad9cf4894e0273b93f482d72cfb599d8e8a9122aede
+Size: 2146868
+MD5sum: edaac3f56ea780444752337834fc8ff4
+SHA1: 54cc383c153707114f8b9cbe2fd2ce23fb199392
+SHA256: 4aceb642c917252874f75ce266b47f568ad925bcb8bd5daa492805d2f9176d64
+SHA512: 4d69bfc0b94dbbdee16974ea31838e5e6673fb7b65f00aace6ad3ae3404859fdc0029d73839b04436a97cb008b7171f956862f4079edbe861db28f275743b518
 Description: ShadowTech ios autolead
 Tag: role::hacker
 Name: shadowiosroothide
